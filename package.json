@@ -1,0 +1,17 @@
+{
+  "name": "winter-counterflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Compare how the age mix changed when the combined dependency ratio barely moved.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/counterflow/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/counterflow/model.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py counterflow"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
